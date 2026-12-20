@@ -1,0 +1,824 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>抓捕逃犯_抓捕逃犯行动方案_抓捕逃犯安全指引</title>
+<meta name="description" content="抓捕逃犯专业信息平台，提供抓捕逃犯行动方案、抓捕逃犯安全指引、抓捕逃犯协作规范与抓捕逃犯实战资讯。">
+<meta name="keywords" content="抓捕逃犯,抓捕逃犯行动方案,抓捕逃犯安全指引,抓捕逃犯协作规范">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.zhuabu-taofan.example/">
+<meta property="og:title" content="抓捕逃犯_抓捕逃犯行动方案_抓捕逃犯安全指引">
+<meta property="og:description" content="抓捕逃犯专业信息平台，提供抓捕逃犯行动方案、安全指引与协作规范。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#0f4c81;
+  --brand-2:#1d6fb8;
+  --brand-3:#e3f0fb;
+  --accent:#c0392b;
+  --accent-soft:#fdeceb;
+  --ink:#15242f;
+  --ink-2:#3c5061;
+  --muted:#6b7f8f;
+  --line:#d8e3ec;
+  --bg:#f4f8fb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(15,76,129,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--brand-2);outline-offset:2px;border-radius:6px}
+.wrap{width:92%;max-width:1180px;margin:0 auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:saturate(180%) blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  font-size:1.35rem;font-weight:800;letter-spacing:.02em;
+  color:var(--brand);display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo .dot{width:.62rem;height:.62rem;border-radius:50%;background:var(--accent);display:inline-block}
+.logo:hover{text-decoration:none}
+.nav{margin-left:auto;display:flex;gap:.2rem;flex-wrap:wrap}
+.nav a{
+  padding:.45rem .7rem;border-radius:8px;color:var(--ink-2);font-size:.94rem;
+  transition:background .2s,color .2s;
+}
+.nav a:hover{background:var(--brand-3);color:var(--brand);text-decoration:none}
+.nav a.active{background:var(--brand);color:#fff}
+.burger{
+  display:none;margin-left:auto;background:var(--brand);color:#fff;border:0;
+  width:44px;height:40px;border-radius:10px;font-size:1.1rem;cursor:pointer;
+}
+@media (max-width:900px){
+  .burger{display:block}
+  .nav{
+    display:none;width:100%;margin:.6rem 0 0;flex-direction:column;
+    background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.4rem;
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.7rem .8rem}
+  .header-inner{flex-wrap:wrap}
+}
+
+/* hero */
+.hero{
+  background:linear-gradient(135deg,#0f4c81 0%,#1d6fb8 55%,#2f8fd0 100%);
+  color:#fff;padding:3.2rem 0 2.6rem;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-8%;top:-30%;width:420px;height:420px;border-radius:50%;
+  background:radial-gradient(circle,rgba(255,255,255,.20),transparent 65%);
+}
+.hero h1{font-size:2.15rem;line-height:1.35;margin:0 0 .9rem;letter-spacing:.01em}
+.hero p{max-width:56ch;color:#e6f2fb;margin:0 0 1.4rem;font-size:1.03rem}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:1.6rem}
+.stat b{display:block;font-size:1.6rem;line-height:1.2}
+.stat span{font-size:.86rem;color:#c9e3f7}
+.hero-cta{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-block;padding:.7rem 1.3rem;border-radius:10px;font-weight:700;cursor:pointer;
+  border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .18s;font-size:.95rem;
+}
+.btn:hover{text-decoration:none;transform:translateY(-2px)}
+.btn-primary{background:#fff;color:var(--brand)}
+.btn-primary:hover{box-shadow:0 8px 20px rgba(0,0,0,.18)}
+.btn-ghost{background:rgba(255,255,255,.14);color:#fff;border-color:rgba(255,255,255,.5)}
+.btn-ghost:hover{background:rgba(255,255,255,.24)}
+
+/* sections */
+section{padding:3rem 0}
+.section-head{margin-bottom:1.6rem}
+.section-head h2{font-size:1.6rem;margin:0 0 .5rem;color:var(--ink)}
+.section-head p{margin:0;color:var(--muted)}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.14em;
+  color:var(--brand-2);background:var(--brand-3);padding:.2rem .6rem;border-radius:6px;margin-bottom:.6rem;
+}
+.band{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* search + tags */
+.tools{display:flex;gap:.8rem;flex-wrap:wrap;align-items:center;margin-bottom:1.2rem}
+.search-box{display:flex;gap:.5rem;flex:1 1 260px}
+.search-box input{
+  flex:1;padding:.65rem .9rem;border:1px solid var(--line);border-radius:10px;
+  font-size:.95rem;background:#fff;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand-2);outline:none;box-shadow:0 0 0 3px rgba(29,111,184,.16)}
+.search-box button{
+  padding:.65rem 1.1rem;border:0;border-radius:10px;background:var(--brand);color:#fff;font-weight:700;cursor:pointer;
+}
+.chips{display:flex;gap:.5rem;flex-wrap:wrap}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.35rem .85rem;border-radius:999px;font-size:.86rem;cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.filter-hint{font-size:.86rem;color:var(--muted);margin:.2rem 0 1rem}
+
+/* case grid */
+.grid{display:grid;gap:1.2rem}
+@media (min-width:640px){.grid-2{grid-template-columns:repeat(2,1fr)}}
+@media (min-width:1000px){.grid-3{grid-template-columns:repeat(3,1fr)}}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#bcd7ee}
+.card .thumb{aspect-ratio:16/10;overflow:hidden;background:#e6eff7}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.card:hover .thumb img{transform:scale(1.05)}
+.card-body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body h3{margin:0;font-size:1.08rem;line-height:1.45}
+.card-body p{margin:0;color:var(--ink-2);font-size:.93rem;flex:1}
+.tagline{display:flex;gap:.4rem;flex-wrap:wrap}
+.tag{font-size:.75rem;background:var(--brand-3);color:var(--brand);padding:.12rem .5rem;border-radius:6px}
+.card-actions{display:flex;align-items:center;gap:.6rem;margin-top:.3rem;flex-wrap:wrap}
+.icon-btn{
+  border:1px solid var(--line);background:#fff;border-radius:8px;padding:.3rem .65rem;
+  font-size:.83rem;color:var(--ink-2);cursor:pointer;display:inline-flex;align-items:center;gap:.3rem;transition:.2s;
+}
+.icon-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.icon-btn.liked{background:var(--accent-soft);border-color:#f0b7b1;color:var(--accent)}
+.icon-btn.saved{background:var(--brand-3);border-color:#a9cde9;color:var(--brand)}
+.icon-btn.ok{background:#e8f7ee;border-color:#a8dcc0;color:#1e7a4a}
+.empty{display:none;padding:1.4rem;text-align:center;color:var(--muted);border:1px dashed var(--line);border-radius:var(--radius);background:#fff}
+
+/* steps */
+.steps{counter-reset:s;display:grid;gap:1rem}
+@media (min-width:760px){.steps{grid-template-columns:repeat(2,1fr)}}
+.step{
+  background:#fff;border:1px solid var(--line);border-left:5px solid var(--brand-2);
+  border-radius:12px;padding:1.1rem 1.2rem;position:relative;transition:box-shadow .2s,transform .2s;
+}
+.step:hover{box-shadow:var(--shadow);transform:translateY(-3px)}
+.step h3{margin:.1rem 0 .5rem;font-size:1.05rem}
+.step p{margin:0;color:var(--ink-2);font-size:.95rem}
+.step::before{
+  counter-increment:s;content:"0" counter(s);
+  position:absolute;right:1rem;top:.8rem;font-size:1.6rem;font-weight:800;color:#dbe9f5;
+}
+
+/* safety list */
+.safety{display:grid;gap:1rem}
+@media (min-width:820px){.safety{grid-template-columns:repeat(2,1fr)}}
+.safety-item{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:1.1rem;
+}
+.safety-item h3{margin:0 0 .45rem;font-size:1.02rem;color:var(--brand)}
+.safety-item ul{margin:0;padding-left:1.1rem;color:var(--ink-2);font-size:.94rem}
+.safety-item li{margin-bottom:.35rem}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;font-size:1rem;
+  font-weight:700;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:#f7fbff}
+.faq-q .mark{color:var(--brand-2);font-weight:800;transition:transform .22s}
+.faq-item.open .mark{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.1rem 1rem;color:var(--ink-2);font-size:.95rem}
+.faq-item.open .faq-a{display:block}
+
+/* news */
+.news-list{display:grid;gap:1.1rem}
+@media (min-width:820px){.news-list{grid-template-columns:1.1fr .9fr;align-items:start}}
+.news{background:#fff;border:1px solid var(--line);border-radius:12px;padding:1.1rem 1.2rem}
+.news h3{margin:0 0 .4rem;font-size:1.05rem}
+.news time{font-size:.8rem;color:var(--muted);display:block;margin-bottom:.4rem}
+.news p{margin:0;color:var(--ink-2);font-size:.94rem}
+
+/* cta band */
+.cta-band{
+  background:linear-gradient(120deg,#0f4c81,#1d6fb8);color:#fff;border-radius:18px;
+  padding:2rem 1.6rem;display:grid;gap:1rem;align-items:center;
+}
+@media (min-width:820px){.cta-band{grid-template-columns:1.4fr 1fr}}
+.cta-band h2{margin:0 0 .5rem;font-size:1.5rem;color:#fff}
+.cta-band p{margin:0;color:#d6ebfa}
+.cta-form{display:flex;gap:.6rem;flex-wrap:wrap}
+.cta-form input{
+  flex:1 1 180px;padding:.7rem .9rem;border-radius:10px;border:0;font-size:.95rem;color:var(--ink);
+}
+.cta-form button{
+  padding:.7rem 1.2rem;border-radius:10px;border:0;background:#fff;color:var(--brand);font-weight:800;cursor:pointer;
+}
+.cta-form button:hover{background:#eaf4fc}
+
+/* footer */
+.site-footer{background:#0c2f4d;color:#c6dced;padding:2.6rem 0 1.4rem;margin-top:0}
+.footer-grid{display:grid;gap:1.6rem}
+@media (min-width:780px){.footer-grid{grid-template-columns:1.4fr 1fr 1fr 1fr}}
+.site-footer h3{font-size:1rem;color:#fff;margin:0 0 .7rem}
+.site-footer a{color:#c6dced;font-size:.92rem;display:block;padding:.18rem 0}
+.site-footer a:hover{color:#fff}
+.site-footer p{font-size:.9rem;color:#a9c4d8;margin:.3rem 0}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.85rem;color:#8fb0c9;
+}
+
+/* misc */
+.note{
+  background:var(--brand-3);border-left:4px solid var(--brand-2);border-radius:10px;
+  padding:.9rem 1.1rem;color:#1b4a74;font-size:.93rem;margin:1.2rem 0;
+}
+.toast{
+  position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);
+  background:#0c2f4d;color:#fff;padding:.7rem 1.1rem;border-radius:10px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:99;max-width:86vw;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:18px;bottom:20px;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;display:none;
+  box-shadow:0 6px 18px rgba(15,76,129,.35);z-index:80;
+}
+.to-top.show{display:block}
+.to-top:hover{background:#0b3d69}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(8,26,42,.56);display:none;align-items:center;justify-content:center;
+  padding:1.2rem;z-index:100;
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:#fff;border-radius:16px;max-width:560px;width:100%;padding:1.5rem;max-height:84vh;overflow:auto;
+  box-shadow:0 20px 50px rgba(0,0,0,.3);
+}
+.modal h3{margin:0 0 .8rem;font-size:1.2rem}
+.modal p{color:var(--ink-2);font-size:.95rem}
+.modal-close{
+  margin-top:1rem;background:var(--brand);color:#fff;border:0;border-radius:10px;padding:.6rem 1.2rem;font-weight:700;cursor:pointer;
+}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"抓捕逃犯",
+  "url":"https://www.zhuabu-taofan.example/",
+  "description":"抓捕逃犯专业信息平台，提供抓捕逃犯行动方案、安全指引与协作规范。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"抓捕逃犯信息中心",
+    "url":"https://www.zhuabu-taofan.example/"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.zhuabu-taofan.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="抓捕逃犯 首页"><span class="dot"></span>抓捕逃犯</a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="nav">☰ 菜单</button>
+    <nav class="nav" id="nav" aria-label="主导航">
+      <a href="#cases" class="nav-link">行动案例</a>
+      <a href="#plan" class="nav-link">行动方案</a>
+      <a href="#safety" class="nav-link">安全指引</a>
+      <a href="#faq" class="nav-link">常见问答</a>
+      <a href="#news" class="nav-link">资讯动态</a>
+      <a href="#join" class="nav-link">协作投稿</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap">
+      <span class="eyebrow">行动方案 · 安全指引 · 协作规范</span>
+      <h1>抓捕逃犯：从信息研判到现场控制的完整行动方案</h1>
+      <p>抓捕逃犯是一项讲求时效、协同与规范的实战工作。本页围绕抓捕逃犯行动方案、抓捕逃犯安全指引和抓捕逃犯协作规范，梳理线索研判、布控蹲守、确认身份、现场控制与后续移交的关键环节，帮助一线协作者在复杂环境中减少风险、提升效率。</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="#plan">查看行动方案</a>
+        <a class="btn btn-ghost" href="#safety">阅读安全指引</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><b>12</b><span>类典型逃犯线索来源</span></div>
+        <div class="stat"><b>8</b><span>步标准抓捕流程</span></div>
+        <div class="stat"><b>36</b><span>条现场安全要点</span></div>
+        <div class="stat"><b>5</b><span>方协作联动机制</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="cases">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">行动案例</span>
+        <h2>抓捕逃犯行动案例筛选与要点复盘</h2>
+        <p>以下案例摘要围绕抓捕逃犯的真实作业场景展开，可按关键词筛选，也可用搜索框快速定位。每一条都标注了关键难点与可复用的抓捕逃犯经验。</p>
+      </div>
+
+      <div class="tools">
+        <div class="search-box">
+          <label class="sr-only" for="caseSearch">搜索行动案例</label>
+          <input id="caseSearch" type="search" placeholder="搜索案例关键词，如 蹲守、移交、身份确认">
+          <button id="searchBtn" type="button">搜索</button>
+        </div>
+        <div class="chips" id="chips" role="group" aria-label="案例标签筛选">
+          <button class="chip active" data-tag="all">全部</button>
+          <button class="chip" data-tag="蹲守">蹲守</button>
+          <button class="chip" data-tag="身份确认">身份确认</button>
+          <button class="chip" data-tag="移交">移交</button>
+          <button class="chip" data-tag="联动">联动</button>
+        </div>
+      </div>
+      <p class="filter-hint" id="filterHint" aria-live="polite">当前显示全部 6 条案例摘要。</p>
+
+      <div class="grid grid-3" id="caseGrid">
+
+        <article class="card" data-tag="蹲守 身份确认" data-text="夜间蹲守 身份确认 城中村 抓捕逃犯 布控点位">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=800&q=70" alt="抓捕逃犯夜间蹲守布控点位示意" loading="lazy"></div>
+          <div class="card-body">
+            <h3>夜间蹲守中的身份确认</h3>
+            <p>城中村路段照明不足，蹲守人员通过行为特征与随身物品进行初步识别，再以二次信息核验完成身份确认，避免误判导致的无效控制。</p>
+            <div class="tagline"><span class="tag">蹲守</span><span class="tag">身份确认</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like" type="button" aria-live="polite">👍 赞 <span class="num">128</span></button>
+              <button class="icon-btn save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="联动 移交" data-text="跨区域联动 移交手续 抓捕逃犯 信息共享">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=800&q=70" alt="抓捕逃犯跨区域联动协作会议场景" loading="lazy"></div>
+          <div class="card-body">
+            <h3>跨区域联动与移交衔接</h3>
+            <p>两地协作单位提前共享轨迹与落脚点信息，移交环节按清单逐项核对材料与人员状态，整个抓捕逃犯流程做到责任清晰、可追溯。</p>
+            <div class="tagline"><span class="tag">联动</span><span class="tag">移交</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like" type="button" aria-live="polite">👍 赞 <span class="num">96</span></button>
+              <button class="icon-btn save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="身份确认" data-text="信息核验 身份确认 抓捕逃犯 人员比对">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=800&q=70" alt="抓捕逃犯身份信息核验与比对流程" loading="lazy"></div>
+          <div class="card-body">
+            <h3>信息核验的多源比对</h3>
+            <p>单一信息源不足以支撑身份确认，行动前通过证件、住宿登记、通信记录等多渠道交叉比对，可显著降低抓捕逃犯过程中的错抓概率。</p>
+            <div class="tagline"><span class="tag">身份确认</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like" type="button" aria-live="polite">👍 赞 <span class="num">154</span></button>
+              <button class="icon-btn save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="蹲守 联动" data-text="多点位 蹲守 联动 抓捕逃犯 交通枢纽">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1474487548417-781cb71495f3?auto=format&fit=crop&w=800&q=70" alt="抓捕逃犯交通枢纽多点位蹲守部署" loading="lazy"></div>
+          <div class="card-body">
+            <h3>交通枢纽多点位蹲守</h3>
+            <p>在出入口、换乘通道与落客区形成扇形观察面，蹲守人员之间保持通讯静默规则，一旦确认目标出现，按预定顺序完成合围。</p>
+            <div class="tagline"><span class="tag">蹲守</span><span class="tag">联动</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like" type="button" aria-live="polite">👍 赞 <span class="num">87</span></button>
+              <button class="icon-btn save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="移交" data-text="移交文书 抓捕逃犯 现场控制 手续">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=800&q=70" alt="抓捕逃犯移交环节文书核对与手续办理" loading="lazy"></div>
+          <div class="card-body">
+            <h3>现场控制后的移交清单</h3>
+            <p>控制只是抓捕逃犯的中间环节。随行物品登记、健康状态记录、移交时间与接收人签字缺一不可，清单化管理能有效避免争议。</p>
+            <div class="tagline"><span class="tag">移交</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like" type="button" aria-live="polite">👍 赞 <span class="num">73</span></button>
+              <button class="icon-btn save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="蹲守 身份确认 联动" data-text="线索研判 蹲守 身份确认 联动 抓捕逃犯 社区">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=800&q=70" alt="抓捕逃犯社区线索研判与蹲守部署讨论" loading="lazy"></div>
+          <div class="card-body">
+            <h3>社区线索研判与快速响应</h3>
+            <p>社区基础信息是最贴近生活的线索来源。通过对作息规律、出入频次的研判，蹲守部署可以更精准，身份确认也更从容。</p>
+            <div class="tagline"><span class="tag">蹲守</span><span class="tag">身份确认</span><span class="tag">联动</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like" type="button" aria-live="polite">👍 赞 <span class="num">109</span></button>
+              <button class="icon-btn save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <div class="empty" id="emptyState">没有匹配的案例，请尝试更换关键词或选择其他标签。</div>
+    </div>
+  </section>
+
+  <section id="plan" class="band">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">行动方案</span>
+        <h2>抓捕逃犯行动方案：八步标准流程</h2>
+        <p>一套可执行的抓捕逃犯行动方案，需要把不确定性拆解为可核查的步骤。以下八步覆盖从线索到收尾的全过程，可根据具体场景裁剪，但顺序不建议颠倒。</p>
+      </div>
+
+      <div class="steps">
+        <div class="step">
+          <h3>线索归集与初步研判</h3>
+          <p>将零散线索按时间、地点、人物关系整理，标注可信度与时效性。研判阶段重点回答三个问题：目标是否仍在本地、可能的活动半径有多大、哪些信息需要尽快补证。</p>
+        </div>
+        <div class="step">
+          <h3>目标画像与行为规律分析</h3>
+          <p>围绕作息时间、常用出行方式、社交关系与消费习惯建立简要画像。抓捕逃犯的成败常常取决于对规律判断的准确度，而不是投入的人数多少。</p>
+        </div>
+        <div class="step">
+          <h3>现场勘察与点位选择</h3>
+          <p>提前勘察路线、出入口、监控盲区与人员疏散方向，确定主控点、观察点与拦截点。点位选择要兼顾隐蔽性与支援可达性，避免把力量集中在狭窄空间。</p>
+        </div>
+        <div class="step">
+          <h3>力量编组与职责分工</h3>
+          <p>明确指挥、观察、控制、记录、核实五类角色，实行一岗一责。通信频道与暗语提前约定，减少现场口头指令造成的歧义与延迟。</p>
+        </div>
+        <div class="step">
+          <h3>蹲守与动态跟踪</h3>
+          <p>蹲守讲求耐心与节奏，避免频繁换位暴露意图。动态跟踪时保持合理间距，遇目标突然改变路线，以观察点接力代替单点猛追。</p>
+        </div>
+        <div class="step">
+          <h3>身份确认与时机把握</h3>
+          <p>确认身份后再动手，是抓捕逃犯的基本原则。选择时机应避开人流高峰、狭窄楼梯和临水临高区域，优先选择空间开阔、便于控制的地段。</p>
+        </div>
+        <div class="step">
+          <h3>现场控制与安全核查</h3>
+          <p>控制动作干净利落，人数与站位形成合围，先控制再核验。同步检查随身物品、健康状态与同行人员，防止出现次生风险或遗漏关联对象。</p>
+        </div>
+        <div class="step">
+          <h3>移交登记与复盘总结</h3>
+          <p>按清单完成人员、物品、时间、接收方四项登记，保留必要影像记录。行动结束后当日复盘，形成可复用的抓捕逃犯经验条目。</p>
+        </div>
+      </div>
+
+      <div class="note">提示：任何抓捕逃犯行动都应遵守法律程序与职权边界，涉及人身控制的环节必须严格执行现场规范与记录要求。</div>
+    </div>
+  </section>
+
+  <section id="safety">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">安全指引</span>
+        <h2>抓捕逃犯安全指引：现场风险与应对要点</h2>
+        <p>抓捕逃犯现场的不确定性远高于日常勤务。安全指引的价值在于把可能的意外提前变成预案，让每个人知道自己该做什么、不该做什么。</p>
+      </div>
+
+      <div class="safety">
+        <div class="safety-item">
+          <h3>一、行动前准备</h3>
+          <ul>
+            <li>确认装备清单：通讯设备、取证记录工具、急救包、防护用品逐项检查。</li>
+            <li>明确撤退路线与备用集合点，制定出现异常时的撤离口令。</li>
+            <li>核实目标近期状态，评估是否存在高风险行为倾向。</li>
+          </ul>
+        </div>
+        <div class="safety-item">
+          <h3>二、蹲守阶段</h3>
+          <ul>
+            <li>车辆与人员位置保持视线互补，避免全部集中在同一观察角度。</li>
+            <li>保持通讯静默，必要时用短暗语沟通，减少暴露概率。</li>
+            <li>轮换休息，避免长时间高强度注视造成的判断力下降。</li>
+          </ul>
+        </div>
+        <div class="safety-item">
+          <h3>三、控制阶段</h3>
+          <ul>
+            <li>保持安全距离，先语言指令后动作，多人协同完成控制。</li>
+            <li>控制方向避开玻璃、楼梯、临水与临高边缘等危险区域。</li>
+            <li>控制后立即检查随身物品，防止危险物品被取用。</li>
+          </ul>
+        </div>
+        <div class="safety-item">
+          <h3>四、事后与归档</h3>
+          <ul>
+            <li>确认每个人都完成签到，核实无遗漏人员与环节。</li>
+            <li>完整填写登记材料，准确记录时间、地点与处理结果。</li>
+            <li>及时沟通心理状态，高强度抓捕逃犯作业后进行必要的交流与疏导。</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="note">安全指引不是束缚，而是让抓捕逃犯行动在可控范围内高效推进的基础。任何环节出现判断困难，都应第一时间上报并等待指令。</div>
+    </div>
+  </section>
+
+  <section id="faq" class="band">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问答</span>
+        <h2>抓捕逃犯常见问题解答</h2>
+        <p>围绕抓捕逃犯行动方案与安全指引，整理协作单位与一线人员最常提出的问题，点击标题展开查看。</p>
+      </div>
+
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">抓捕逃犯前为什么必须做现场勘察？<span class="mark">+</span></button>
+          <div class="faq-a">现场勘察决定了点位选择、力量分配与撤退路线。没有勘察的抓捕逃犯方案往往依赖临时判断，一旦目标改变路线或现场出现围观人群，就容易陷入被动。勘察同时能发现监控盲区、通道限制等细节，为后续身份确认与现场控制提供依据。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">身份确认到什么程度才可以实施控制？<span class="mark">+</span></button>
+          <div class="faq-a">建议达到两项以上独立信息源交叉印证，例如证件信息与住宿登记一致，或体貌特征与既往记录吻合。抓捕逃犯过程中最忌讳仅凭单一印象动手，误控不仅带来额外风险，也会影响后续工作的可信度。若时间紧迫，可先保持观察并快速补证，再择机行动。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">蹲守时间过长如何保持判断准确？<span class="mark">+</span></button>
+          <div class="faq-a">采用轮换观察机制，单次连续观察不宜过久，保持判断力的新鲜度。同时把观察任务拆分为体貌、行为、随身物品三类，每人专注一类信息，减少遗漏。通讯保持静默，重要变化以简短暗语传递，这种方式在长时间蹲守的抓捕逃犯作业中被广泛采用。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">跨区域协作时最容易出现什么问题？<span class="mark">+</span></button>
+          <div class="faq-a">最常见的是信息口径不一致与移交责任模糊。建议在行动前统一信息模板，明确由哪一方主导现场、哪一方负责接收，并在移交环节逐项核对人员、物品、文书与时间。把抓捕逃犯协作规范落到清单上，比口头约定更可靠。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">行动复盘应该关注哪些内容？<span class="mark">+</span></button>
+          <div class="faq-a">复盘重点有三：一是时间线，从线索到控制各环节耗时是否合理；二是决策点，哪些判断正确、哪些依赖运气；三是执行细节，例如通讯是否顺畅、站位是否合理。把这些转化为条目化的经验，能让下一次抓捕逃犯行动方案更贴近实际。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">资讯动态</span>
+        <h2>抓捕逃犯资讯与实战观察</h2>
+        <p>汇总近期抓捕逃犯相关的工作动态与实践观察，内容包括技术手段的应用、协作机制的优化以及现场规范的最新要求。</p>
+      </div>
+
+      <div class="news-list">
+        <div>
+          <article class="news">
+            <time datetime="2026-11-28">2026年11月28日</time>
+            <h3>信息研判前置化成为抓捕逃犯新常态</h3>
+            <p>多地协作单位近期调整工作节奏，将线索研判与目标画像环节前移，把抓捕逃犯的重心从事后追索转向事前预判。实践显示，研判前置能明显减少无效蹲守时间，也让现场控制更有把握。相关经验正在被整理为可复用的流程模板。</p>
+          </article>
+          <article class="news" style="margin-top:1.1rem">
+            <time datetime="2026-11-16">2026年11月16日</time>
+            <h3>蹲守规范细节再细化，安全指引同步更新</h3>
+            <p>针对长时间蹲守中的疲劳判断与通讯暴露问题，新版抓捕逃犯安全指引补充了轮换机制与静默通讯细则。指引强调，蹲守人员应在行动前明确观察分工，避免多人重复关注同一信息而造成整体盲区。</p>
+          </article>
+          <article class="news" style="margin-top:1.1rem">
+            <time datetime="2026-11-05">2026年11月5日</time>
+            <h3>社区协作力量在抓捕逃犯中的作用日益突出</h3>
+            <p>社区一线掌握着最贴近生活的信息，作息规律、出入频次与临时落脚点往往能提供关键提示。近期多条抓捕逃犯案例表明，社区线索的及时反馈显著缩短了确认身份所需时间，也降低了现场控制的不确定性。</p>
+          </article>
+        </div>
+        <aside>
+          <div class="news">
+            <h3>本周行动要点</h3>
+            <p>1. 先勘察后部署，避免临时起意；<br>
+               2. 身份确认坚持多源印证；<br>
+               3. 控制地点避开狭窄与高危区域；<br>
+               4. 移交环节逐项登记，责任到人；<br>
+               5. 当日复盘，形成抓捕逃犯经验条目。</p>
+          </div>
+          <div class="news" style="margin-top:1.1rem">
+            <h3>协作规范要点</h3>
+            <p>统一信息模板、明确主导方、交接留痕三项要求，是抓捕逃犯跨单位协作的基本共识。规范看似繁琐，却能在突发情况下大幅降低沟通成本。</p>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="join" class="band">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>参与抓捕逃犯经验共建</h2>
+          <p>你的现场经验，可能正是别人方案里的关键一行。欢迎提交抓捕逃犯行动方案建议、安全指引条款或实战复盘笔记，我们会在核验后整理发布。</p>
+        </div>
+        <form class="cta-form" id="joinForm" novalidate>
+          <label class="sr-only" for="joinEmail">邮箱</label>
+          <input id="joinEmail" type="email" placeholder="填写接收邮箱，获取投稿指引" required>
+          <button type="submit">获取投稿入口</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>抓捕逃犯</h3>
+        <p>面向一线协作者的抓捕逃犯信息平台，聚焦行动方案、安全指引与协作规范，内容以实战复盘与流程梳理为主。</p>
+      </div>
+      <div>
+        <h3>行动方案</h3>
+        <a href="#plan">八步标准流程</a>
+        <a href="#plan">现场勘察要点</a>
+        <a href="#plan">时机把握原则</a>
+      </div>
+      <div>
+        <h3>安全指引</h3>
+        <a href="#safety">行动前准备</a>
+        <a href="#safety">蹲守阶段要点</a>
+        <a href="#safety">控制阶段规范</a>
+      </div>
+      <div>
+        <h3>更多内容</h3>
+        <a href="#cases">行动案例筛选</a>
+        <a href="#faq">常见问答</a>
+        <a href="#news">资讯动态</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 抓捕逃犯信息中心 · 内容仅供参考与学习交流</span>
+      <span>更新时间：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">投稿入口说明</h3>
+    <p id="modalBody">请将你的抓捕逃犯行动方案建议、安全指引条款或复盘笔记整理为文字稿，发送至 chengguo@zhuabu-taofan.example。提交内容应说明场景背景、关键判断与可复用要点，我们会在三个工作日内完成初步核验并给出反馈。</p>
+    <button class="modal-close" id="modalClose" type="button">我知道了</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('nav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    });
+  });
+
+  /* 导航高亮 */
+  var links = Array.prototype.slice.call(document.querySelectorAll('.nav-link'));
+  var sections = links.map(function(l){ return document.querySelector(l.getAttribute('href')); });
+  function setActive(){
+    var pos = window.scrollY + 140;
+    var idx = 0;
+    sections.forEach(function(s,i){ if(s && s.offsetTop <= pos) idx = i; });
+    links.forEach(function(l,i){ l.classList.toggle('active', i === idx); });
+  }
+  window.addEventListener('scroll', setActive, {passive:true});
+  setActive();
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 案例筛选 */
+  var grid = document.getElementById('caseGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var searchInput = document.getElementById('caseSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  var hint = document.getElementById('filterHint');
+  var empty = document.getElementById('emptyState');
+  var currentTag = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim();
+    var shown = 0;
+    cards.forEach(function(c){
+      var tagOk = (currentTag === 'all') || (c.getAttribute('data-tag') || '').indexOf(currentTag) > -1;
+      var text = (c.getAttribute('data-text') || '') + ' ' + c.textContent;
+      var kwOk = kw === '' || text.indexOf(kw) > -1;
+      var ok = tagOk && kwOk;
+      c.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    empty.style.display = shown === 0 ? 'block' : 'none';
+    if(kw !== '' || currentTag !== 'all'){
+      hint.textContent = '筛选结果：共 ' + shown + ' 条案例摘要' + (kw ? '，关键词“' + kw + '”' : '') + (currentTag !== 'all' ? '，标签“' + currentTag + '”' : '') + '。';
+    } else {
+      hint.textContent = '当前显示全部 ' + cards.length + ' 条案例摘要。';
+    }
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  searchBtn.addEventListener('click', function(){
+    applyFilter();
+    if(searchInput.value.trim()) toast('已按关键词筛选案例');
+  });
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+  applyFilter();
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var num = btn.querySelector('.num');
+      var n = parseInt(num.textContent, 10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        num.textContent = n - 1;
+      } else {
+        btn.classList.add('liked');
+        num.textContent = n + 1;
+      }
+    });
+  });
+  document.querySelectorAll('.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('saved');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      toast(on ? '已加入收藏，稍后可在本页继续查看' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 投稿入口弹窗 */
+  var mask = document.getElementById('modalMask');
+  var modalClose = document.getElementById('modalClose');
+  var joinForm = document.getElementById('joinForm');
+  var joinEmail = document.getElementById('joinEmail');
+  joinForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = (joinEmail.value || '').trim();
+    if(v === '' || v.indexOf('@') === -1){
+      joinEmail.focus();
+      toast('请填写有效的接收邮箱地址');
+      return;
+    }
+    mask.classList.add('show');
+    joinEmail.value = '';
+  });
+  modalClose.addEventListener('click', function(){ mask.classList.remove('show'); });
+  mask.addEventListener('click', function(e){ if(e.target === mask) mask.classList.remove('show'); });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') mask.classList.remove('show');
+  });
+})();
+</script>
+</body>
+</html>
